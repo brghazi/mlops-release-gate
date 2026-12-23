@@ -1,0 +1,7 @@
+{
+  "baseline": "v1.0.0",
+  "candidate": "v1.1.0",
+  "delta_accuracy": -0.083,
+  "delta_macro_f1": -0.08,
+  "candidate_beats_baseline": false
+}

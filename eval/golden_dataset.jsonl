@@ -1,0 +1,24 @@
+{"id":"T01","text":"I want a full refund for my order","expected_category":"billing"}
+{"id":"T02","text":"I was double charged on my card","expected_category":"billing"}
+{"id":"T03","text":"Invoice total looks wrong","expected_category":"billing"}
+{"id":"T04","text":"Refund still not showing in bank","expected_category":"billing"}
+{"id":"T05","text":"Payment failed at checkout","expected_category":"billing"}
+{"id":"T06","text":"Charged delivery fee twice","expected_category":"billing"}
+{"id":"T07","text":"Driver is 40 minutes late","expected_category":"delivery"}
+{"id":"T08","text":"Rider took a wrong turn","expected_category":"delivery"}
+{"id":"T09","text":"Where is my delivery driver now","expected_category":"delivery"}
+{"id":"T10","text":"Order marked delivered but never arrived","expected_category":"delivery"}
+{"id":"T11","text":"Delivery driver was rude","expected_category":"delivery"}
+{"id":"T12","text":"Late night delivery ETA changed","expected_category":"delivery"}
+{"id":"T13","text":"Burger and fries are missing from bag","expected_category":"general"}
+{"id":"T14","text":"Missing item from my combo meal","expected_category":"general"}
+{"id":"T15","text":"Restaurant forgot the drink","expected_category":"general"}
+{"id":"T16","text":"How do I update my saved address","expected_category":"general"}
+{"id":"T17","text":"Can I change my phone number","expected_category":"general"}
+{"id":"T18","text":"App keeps logging me out","expected_category":"general"}
+{"id":"T19","text":"Do you have halal options","expected_category":"general"}
+{"id":"T20","text":"Promo code is not applying","expected_category":"billing"}
+{"id":"T21","text":"Driver left food at neighbor door","expected_category":"delivery"}
+{"id":"T22","text":"Need a tax receipt for last month","expected_category":"billing"}
+{"id":"T23","text":"Cold food on arrival, need help","expected_category":"general"}
+{"id":"T24","text":"Update account email address","expected_category":"general"}
