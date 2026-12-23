@@ -15,5 +15,11 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - run: pytest -q
-      - run: python eval/gate.py v1.0.0
+      - name: Run tests
+        env:
+          PYTHONPATH: .
+        run: python -m pytest -q
+      - name: Run release gate
+        env:
+          PYTHONPATH: .
+        run: python eval/gate.py v1.0.0
