@@ -1,0 +1,13 @@
+{
+  "total_requests": 35,
+  "error_count": 6,
+  "error_rate": 0.1714,
+  "p95_latency_ms": 0.009,
+  "ref_avg_text_len": 17.3,
+  "cur_avg_text_len": 70.4,
+  "drift_ratio": 4.069,
+  "alerts_triggered": [
+    "HIGH_ERROR_RATE: 17.14% > 5.00%",
+    "INPUT_LENGTH_DRIFT: ratio 4.069 > 1.6"
+  ]
+}
