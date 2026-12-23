@@ -1,35 +1,35 @@
-{"request_id": "f01082b2-1a97-4200-8b17-4670826eb923", "version": "v1.0.0", "status": 200, "latency_ms": 0.01, "text_len": 22, "category": "billing", "confidence": 0.78, "error": null}
-{"request_id": "ca82b7ec-105a-4397-8511-7e70300a4ba1", "version": "v1.0.0", "status": 200, "latency_ms": 0.009, "text_len": 22, "category": "billing", "confidence": 0.78, "error": null}
-{"request_id": "b2851129-4e5c-4089-90ae-949016b378b8", "version": "v1.0.0", "status": 200, "latency_ms": 0.005, "text_len": 14, "category": "general", "confidence": 0.65, "error": null}
-{"request_id": "04d21405-fef6-422e-86a5-c7360cc20218", "version": "v1.0.0", "status": 200, "latency_ms": 0.003, "text_len": 20, "category": "general", "confidence": 0.65, "error": null}
-{"request_id": "ef5b76b4-52f0-4c82-9e9e-b21af3e20431", "version": "v1.0.0", "status": 200, "latency_ms": 0.004, "text_len": 17, "category": "general", "confidence": 0.65, "error": null}
-{"request_id": "074fa87f-a473-41f1-9312-56b8728ef50f", "version": "v1.0.0", "status": 200, "latency_ms": 0.003, "text_len": 14, "category": "general", "confidence": 0.65, "error": null}
-{"request_id": "39a0f4a7-7104-4d8c-b5e8-c41890386b17", "version": "v1.0.0", "status": 200, "latency_ms": 0.003, "text_len": 17, "category": "general", "confidence": 0.65, "error": null}
-{"request_id": "3f04aca5-0488-4490-8cac-8e373c82f1de", "version": "v1.0.0", "status": 200, "latency_ms": 0.002, "text_len": 13, "category": "billing", "confidence": 0.78, "error": null}
-{"request_id": "bd7424b6-07d0-432e-9040-268eee6a978a", "version": "v1.0.0", "status": 200, "latency_ms": 0.002, "text_len": 15, "category": "general", "confidence": 0.65, "error": null}
-{"request_id": "3c23e7ea-7645-4acc-95e7-62991f9dd39d", "version": "v1.0.0", "status": 200, "latency_ms": 0.002, "text_len": 19, "category": "general", "confidence": 0.65, "error": null}
-{"request_id": "b5a37732-eadc-45ac-b8f0-f9321bf40e4d", "version": "v1.0.0", "status": 200, "latency_ms": 0.002, "text_len": 22, "category": "billing", "confidence": 0.78, "error": null}
-{"request_id": "52743e5b-8b40-4d8f-a951-bd91132846a4", "version": "v1.0.0", "status": 200, "latency_ms": 0.002, "text_len": 22, "category": "billing", "confidence": 0.78, "error": null}
-{"request_id": "e5c6c090-0b16-493f-a5f2-2cc8e7ceaacb", "version": "v1.0.0", "status": 200, "latency_ms": 0.002, "text_len": 14, "category": "general", "confidence": 0.65, "error": null}
-{"request_id": "f093efd2-0de7-4439-a466-4c1a2eddcf6c", "version": "v1.0.0", "status": 200, "latency_ms": 0.002, "text_len": 20, "category": "general", "confidence": 0.65, "error": null}
-{"request_id": "b650050e-acfd-4b65-8a0e-78d4894e2da8", "version": "v1.0.0", "status": 200, "latency_ms": 0.002, "text_len": 17, "category": "general", "confidence": 0.65, "error": null}
-{"request_id": "f217d747-35e5-4441-ae9b-f35189a927c5", "version": "v1.0.0", "status": 200, "latency_ms": 0.002, "text_len": 14, "category": "general", "confidence": 0.65, "error": null}
-{"request_id": "1b467ccb-8392-40cb-be7e-f0916c0596b0", "version": "v1.0.0", "status": 200, "latency_ms": 0.002, "text_len": 17, "category": "general", "confidence": 0.65, "error": null}
-{"request_id": "315082dc-dc33-4b8b-9551-6b9a558721c0", "version": "v1.0.0", "status": 200, "latency_ms": 0.002, "text_len": 13, "category": "billing", "confidence": 0.78, "error": null}
-{"request_id": "c1b6d8e0-c198-4436-8b0b-aa1166f67916", "version": "v1.0.0", "status": 200, "latency_ms": 0.002, "text_len": 15, "category": "general", "confidence": 0.65, "error": null}
-{"request_id": "a01a7ac0-b278-44b4-a691-e92e75bec976", "version": "v1.0.0", "status": 200, "latency_ms": 0.002, "text_len": 19, "category": "general", "confidence": 0.65, "error": null}
-{"request_id": "c981ddca-fb38-47e5-a0f4-472247a94f8f", "version": "v1.1.0", "status": 500, "latency_ms": 0.01, "text_len": 138, "category": "error", "confidence": 0.0, "error": "Simulated upstream timeout"}
-{"request_id": "0775909f-d940-4fa0-97b6-d07edd843a20", "version": "v1.1.0", "status": 500, "latency_ms": 0.006, "text_len": 1, "category": "error", "confidence": 0.0, "error": "Simulated upstream timeout"}
-{"request_id": "83f9a328-45a9-41fc-9fca-b7bd00c368a3", "version": "v1.1.0", "status": 200, "latency_ms": 0.008, "text_len": 142, "category": "general", "confidence": 0.7, "error": null}
-{"request_id": "0313e5ea-d94d-4dbf-86ec-ef0aacdb5372", "version": "v1.1.0", "status": 422, "latency_ms": 0.008, "text_len": 2, "category": "error", "confidence": 0.0, "error": "Invalid short payload"}
-{"request_id": "c98c80ed-1db9-4706-937d-7b459d2a5521", "version": "v1.1.0", "status": 200, "latency_ms": 0.006, "text_len": 126, "category": "general", "confidence": 0.7, "error": null}
-{"request_id": "62105113-fcf9-4aef-8cb6-26a4bb52490e", "version": "v1.1.0", "status": 200, "latency_ms": 0.003, "text_len": 4, "category": "delivery", "confidence": 0.88, "error": null}
-{"request_id": "f08ac4f0-b3f6-480b-b104-937a9cf63a97", "version": "v1.1.0", "status": 200, "latency_ms": 0.005, "text_len": 132, "category": "general", "confidence": 0.7, "error": null}
-{"request_id": "b57b0fe7-2a5b-440e-9af0-abdedc064d4f", "version": "v1.1.0", "status": 422, "latency_ms": 0.005, "text_len": 1, "category": "error", "confidence": 0.0, "error": "Invalid short payload"}
-{"request_id": "5ca0a9dc-9dec-433d-b241-61fcc0d47121", "version": "v1.1.0", "status": 200, "latency_ms": 0.005, "text_len": 128, "category": "general", "confidence": 0.7, "error": null}
-{"request_id": "9e7b297e-38e3-481c-b6e5-3632cbc8b3fe", "version": "v1.1.0", "status": 422, "latency_ms": 0.004, "text_len": 2, "category": "error", "confidence": 0.0, "error": "Invalid short payload"}
-{"request_id": "9d839cd2-3b35-4d7c-a101-65a472126410", "version": "v1.1.0", "status": 200, "latency_ms": 0.005, "text_len": 126, "category": "general", "confidence": 0.7, "error": null}
-{"request_id": "27a8a4dd-67bc-425f-be2e-bc6adb6f28fa", "version": "v1.1.0", "status": 200, "latency_ms": 0.002, "text_len": 6, "category": "billing", "confidence": 0.91, "error": null}
-{"request_id": "41b20777-950c-4881-a07e-4c4c89e62368", "version": "v1.1.0", "status": 200, "latency_ms": 0.004, "text_len": 126, "category": "general", "confidence": 0.7, "error": null}
-{"request_id": "5e224bae-7f84-49d9-9e2c-912b8bd11fed", "version": "v1.1.0", "status": 422, "latency_ms": 0.003, "text_len": 2, "category": "error", "confidence": 0.0, "error": "Invalid short payload"}
-{"request_id": "fa9ba2d0-24f9-4250-a25f-db4ce2445f33", "version": "v1.1.0", "status": 200, "latency_ms": 0.006, "text_len": 120, "category": "general", "confidence": 0.7, "error": null}
+{"request_id": "89866f0d-fd95-4a5f-a33b-cc5b84b43519", "version": "v1.0.0", "status": 200, "latency_ms": 0.019, "text_len": 22, "category": "billing", "confidence": 0.85, "error": null}
+{"request_id": "68520a04-3b8c-43f6-ac88-7866b66a372c", "version": "v1.0.0", "status": 200, "latency_ms": 0.015, "text_len": 22, "category": "billing", "confidence": 0.85, "error": null}
+{"request_id": "ffe93736-155d-426a-ac14-9b038b55ff24", "version": "v1.0.0", "status": 200, "latency_ms": 0.014, "text_len": 14, "category": "delivery", "confidence": 0.84, "error": null}
+{"request_id": "c96b3ba8-2011-4906-8cb5-bc61f185ef1e", "version": "v1.0.0", "status": 200, "latency_ms": 0.011, "text_len": 20, "category": "general", "confidence": 0.72, "error": null}
+{"request_id": "a14ebc77-b043-469c-bfa7-3a4dbbb29feb", "version": "v1.0.0", "status": 200, "latency_ms": 0.006, "text_len": 17, "category": "billing", "confidence": 0.85, "error": null}
+{"request_id": "318b531f-4d03-4dee-93ee-4b6d00f52345", "version": "v1.0.0", "status": 200, "latency_ms": 0.009, "text_len": 14, "category": "delivery", "confidence": 0.84, "error": null}
+{"request_id": "8a812e89-bf34-4b22-a5de-1dcf6da63d04", "version": "v1.0.0", "status": 200, "latency_ms": 0.01, "text_len": 17, "category": "general", "confidence": 0.72, "error": null}
+{"request_id": "536bb64d-f062-4442-8c3c-1d0c2fe183e5", "version": "v1.0.0", "status": 200, "latency_ms": 0.004, "text_len": 13, "category": "billing", "confidence": 0.85, "error": null}
+{"request_id": "c7dbf238-184e-4815-8829-3d9ae110e59f", "version": "v1.0.0", "status": 200, "latency_ms": 0.008, "text_len": 15, "category": "delivery", "confidence": 0.84, "error": null}
+{"request_id": "f470a606-e261-4dc3-aa2a-aaedf232a032", "version": "v1.0.0", "status": 200, "latency_ms": 0.021, "text_len": 19, "category": "general", "confidence": 0.72, "error": null}
+{"request_id": "629ff495-2282-40d8-a778-acac68c4837a", "version": "v1.0.0", "status": 200, "latency_ms": 0.004, "text_len": 22, "category": "billing", "confidence": 0.85, "error": null}
+{"request_id": "8032af14-cc55-4596-9c0c-975d47015e86", "version": "v1.0.0", "status": 200, "latency_ms": 0.004, "text_len": 22, "category": "billing", "confidence": 0.85, "error": null}
+{"request_id": "e2c29c1d-6fbd-4c5f-8879-1acc636d97c5", "version": "v1.0.0", "status": 200, "latency_ms": 0.007, "text_len": 14, "category": "delivery", "confidence": 0.84, "error": null}
+{"request_id": "e796915e-6f27-4fa9-b1ea-d4864ce68d7d", "version": "v1.0.0", "status": 200, "latency_ms": 0.009, "text_len": 20, "category": "general", "confidence": 0.72, "error": null}
+{"request_id": "1092b35d-3066-484e-baa5-c768b1254251", "version": "v1.0.0", "status": 200, "latency_ms": 0.005, "text_len": 17, "category": "billing", "confidence": 0.85, "error": null}
+{"request_id": "0a8426c9-939a-4762-b02f-8a991dbe564f", "version": "v1.0.0", "status": 200, "latency_ms": 0.008, "text_len": 14, "category": "delivery", "confidence": 0.84, "error": null}
+{"request_id": "5c7a0efd-ae9e-4342-b0e5-670ab1a8f9d8", "version": "v1.0.0", "status": 200, "latency_ms": 0.009, "text_len": 17, "category": "general", "confidence": 0.72, "error": null}
+{"request_id": "e99638dd-40bf-411d-89d3-9993690dfca5", "version": "v1.0.0", "status": 200, "latency_ms": 0.004, "text_len": 13, "category": "billing", "confidence": 0.85, "error": null}
+{"request_id": "c9fe53e4-ae6e-44e5-b98e-89131fe8fd45", "version": "v1.0.0", "status": 200, "latency_ms": 0.016, "text_len": 15, "category": "delivery", "confidence": 0.84, "error": null}
+{"request_id": "034b00d7-4b63-4796-ac68-e4935379103e", "version": "v1.0.0", "status": 200, "latency_ms": 0.009, "text_len": 19, "category": "general", "confidence": 0.72, "error": null}
+{"request_id": "199939f3-102f-45ed-a830-9cecd1b0345d", "version": "v1.1.0", "status": 500, "latency_ms": 0.011, "text_len": 138, "category": "error", "confidence": 0.0, "error": "Simulated upstream timeout"}
+{"request_id": "3bb34bc1-0e88-46ac-b4d0-bdff4da18e52", "version": "v1.1.0", "status": 500, "latency_ms": 0.006, "text_len": 1, "category": "error", "confidence": 0.0, "error": "Simulated upstream timeout"}
+{"request_id": "3ccea8b5-b319-4876-a7aa-1317fa803ad9", "version": "v1.1.0", "status": 200, "latency_ms": 0.008, "text_len": 142, "category": "general", "confidence": 0.7, "error": null}
+{"request_id": "a7182065-8031-46a8-b64c-19e7b853f587", "version": "v1.1.0", "status": 422, "latency_ms": 0.008, "text_len": 2, "category": "error", "confidence": 0.0, "error": "Invalid short payload"}
+{"request_id": "a2765841-dd36-48ac-afc2-c51fb88fcd4c", "version": "v1.1.0", "status": 200, "latency_ms": 0.006, "text_len": 126, "category": "general", "confidence": 0.7, "error": null}
+{"request_id": "f66fe5cd-7435-4fcb-9a2b-e65f39a3e004", "version": "v1.1.0", "status": 200, "latency_ms": 0.004, "text_len": 4, "category": "delivery", "confidence": 0.88, "error": null}
+{"request_id": "db52cde3-d8d9-467f-834c-95764a702e86", "version": "v1.1.0", "status": 200, "latency_ms": 0.005, "text_len": 132, "category": "general", "confidence": 0.7, "error": null}
+{"request_id": "8d1120fd-2b97-4ef9-985c-fd2d5ac16fbf", "version": "v1.1.0", "status": 422, "latency_ms": 0.004, "text_len": 1, "category": "error", "confidence": 0.0, "error": "Invalid short payload"}
+{"request_id": "311c6413-5ff5-4ded-a3d1-35a1b9c045a5", "version": "v1.1.0", "status": 200, "latency_ms": 0.006, "text_len": 128, "category": "general", "confidence": 0.7, "error": null}
+{"request_id": "75365dc5-77a2-407b-ac75-8b9a2a376793", "version": "v1.1.0", "status": 422, "latency_ms": 0.003, "text_len": 2, "category": "error", "confidence": 0.0, "error": "Invalid short payload"}
+{"request_id": "f6407019-3673-43f9-9474-55b1211fce5c", "version": "v1.1.0", "status": 200, "latency_ms": 0.006, "text_len": 126, "category": "general", "confidence": 0.7, "error": null}
+{"request_id": "14e1eaa7-ce16-4f60-b7e9-9c752f1c1b3f", "version": "v1.1.0", "status": 200, "latency_ms": 0.003, "text_len": 6, "category": "billing", "confidence": 0.91, "error": null}
+{"request_id": "72165e23-3baa-48e8-bd3d-e682f3311791", "version": "v1.1.0", "status": 200, "latency_ms": 0.004, "text_len": 126, "category": "general", "confidence": 0.7, "error": null}
+{"request_id": "7467f36b-1457-4f74-b75f-b6f1f28f39e1", "version": "v1.1.0", "status": 422, "latency_ms": 0.003, "text_len": 2, "category": "error", "confidence": 0.0, "error": "Invalid short payload"}
+{"request_id": "10c46ea1-1c53-4b00-8f2d-3538f46a90df", "version": "v1.1.0", "status": 200, "latency_ms": 0.006, "text_len": 120, "category": "general", "confidence": 0.7, "error": null}

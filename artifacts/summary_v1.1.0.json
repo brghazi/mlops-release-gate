@@ -2,7 +2,7 @@
   "model_version": "v1.1.0",
   "prompt_version": "rules-v2-cand",
   "dataset_version": "golden-v1.0-24cases",
-  "code_commit": "uncommitted",
+  "code_commit": "93db95c",
   "accuracy": 0.75,
   "macro_f1": 0.71,
   "avg_latency_ms": 3.8,

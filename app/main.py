@@ -8,9 +8,11 @@ app = FastAPI(title="Support Triage Service", version="1.0.0")
 def run_model(text: str, version: str) -> tuple[str, float]:
     lower = text.lower()
     if version == "v1.0.0":
-        if "refund" in lower or "charged" in lower:
-            return "billing", 0.78
-        return "general", 0.65
+        if any(k in lower for k in ("refund", "charged", "charge", "invoice", "payment", "receipt", "promo")):
+            return "billing", 0.85
+        if any(k in lower for k in ("driver", "rider", "late", "delivery", "delivered")):
+            return "delivery", 0.84
+        return "general", 0.72
     if version == "v1.1.0":
         # Candidate: slightly sharper routing, intentionally flawed on "missing item" for gate demo
         if "refund" in lower or "double charge" in lower:
